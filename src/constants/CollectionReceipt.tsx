@@ -261,6 +261,7 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     "TUBU",
     "ELSA",
     "DSMBN",
+    "CAMH",
   ];
 
   const fdlOrOldSizeData = [
@@ -479,8 +480,8 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     //   return <Dipolog2 data={data} />;
     // case "MOLH" === user?.branchCode:
     //   return <HDMolave data={data} />; //OR
-    case "CAMH" === user?.branchCode:
-      return <HDCamino data={data} />; //OR
+    // case "CAMH" === user?.branchCode:
+    //   return <HDCamino data={data} />; //OR
     // case "OZAH" === user?.branchCode:
     //   return <HDOzamiz data={data} />; //OR
     // case "VETH" === user?.branchCode:
@@ -566,7 +567,7 @@ const CollectionReceipt: React.FC<PrintPageProps> = ({ data }) => {
     // case "DSMTG" === user?.branchCode:
     //   return <Tagum data={data} />;
     case "SLIL" === user?.branchCode:
-      return <SMCTLiloan data={data} />; 
+      return <SMCTLiloan data={data} />;
     // case "BUUD" === user?.branchCode:
     //   return <Buug data={data} />;
     // case "IMED" === user?.branchCode:
